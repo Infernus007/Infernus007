@@ -1,0 +1,22 @@
+<p align="center">
+  <img src="assets/banner.gif" alt="Pixel-art banner: a small hooded explorer collects three gems in a dungeon corridor, unlocks a padlock, and the name Jash Naik types out above" width="100%">
+</p>
+
+I'm Jash. I find the holes in web apps and APIs, and then I build the tools that would have found them faster.
+
+Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production systems as a VAPT intern at Forenzy Networks. Before that I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug.
+
+### Things I've made
+
+- **[VILGAX](https://jashnaik.vercel.app/en/docs/security/projects/vilgax)**: an autonomous pentesting platform. One agent, a goal, and a rule that it can't call the job done until it shows what it hasn't covered.
+- **[Ṛju](https://github.com/Infernus007/rju)**: a harness that gets small, local models through multi-phase pentests. Up to 7× more findings on 44 OWASP targets, zero false positives.
+- **[MemAgent](https://github.com/Infernus007/MemAgent)**: the memory layer behind both: a 768-token memory that never grows, and shell state that survives between phases.
+- **[VESSA](https://github.com/Infernus007/Vessa)**: a WAF where regex rules and a DistilBERT classifier check each other's work.
+
+### What the work taught me
+
+- Small models don't need a bigger context window as much as they need a plan.
+
+### Find me
+
+[Portfolio](https://jashnaik.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jash-naik/) · Gujarat, India
