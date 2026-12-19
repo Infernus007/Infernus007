@@ -15,6 +15,7 @@ Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production 
 
 ### What the work taught me
 
+- LLM judges grade code on how it looks. Our paper, accepted with Springer, found they pass 89.6–100% of C programs with real memory bugs.
 - Small models don't need a bigger context window as much as they need a plan.
 
 ### Find me
