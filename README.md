@@ -8,15 +8,19 @@ I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks
 
 ### Things I've made
 
-- **[VILGAX](https://jashnaik-portfolio.vercel.app/en/docs/security/projects/vilgax)**: an autonomous pentesting platform. One agent, a goal, and a rule that it can't call the job done until it shows what it hasn't covered.
-- **[Ṛju](https://github.com/Infernus007/rju)**: a harness that gets small, local models through multi-phase pentests. Up to 7× more findings on 44 OWASP targets, zero false positives.
-- **[MemAgent](https://github.com/Infernus007/MemAgent)**: the memory layer behind both: a 768-token memory that never grows, and shell state that survives between phases.
-- **[VESSA](https://github.com/Infernus007/Vessa)**: a WAF where regex rules and a DistilBERT classifier check each other's work.
+- **[VILGAX](https://jashnaik-portfolio.vercel.app/en/docs/security/projects/vilgax)**: an autonomous VAPT platform. One agent works toward a goal and can't call the job done until it shows what it hasn't covered.
+- **[Ṛju](https://github.com/Infernus007/rju)**: for pentests where client data can't leave the network. Small local models run multi-phase tests, and you can drive it from Claude Code or Cursor over MCP, with scope and approval checks on every action. Up to 7× more findings on 44 OWASP targets, zero false positives.
+- **[MemAgent](https://github.com/Infernus007/MemAgent)**: memory for any agent that reads tool output. An 8,233-token `nmap` dump becomes a 235-token panel, and shell state carries from one phase to the next.
+- **[VESSA](https://github.com/Infernus007/Vessa)**: a self-hosted WAF you put in front of any HTTP app as a proxy or middleware. Signature rules, a DistilBERT classifier and threat intel each check every request.
 
 ### What the work taught me
 
 - LLM judges grade code on how it looks. Our paper, accepted with Springer and presented at iwAIIS 2026, found they pass 89.6–100% of C programs with real memory bugs.
 - Small models don't need a bigger context window as much as they need a plan.
+
+### What I work with
+
+Burp Suite · Nmap · Nuclei · Python · TypeScript · React and Next.js · FastAPI · Docker
 
 ### Find me
 
