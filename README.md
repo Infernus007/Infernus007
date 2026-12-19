@@ -4,7 +4,7 @@
 
 I'm Jash. I find the holes in web apps and APIs, and then I build the tools that would have found them faster.
 
-I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks and Android apps and build agent harnesses that run those tests and back every finding with evidence. I joined as a VAPT intern and stayed. Before security I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug. MSc in Cybersecurity from NFSU.
+I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks and Android apps and build agent harnesses that run those tests and back every finding with evidence. I joined as a VAPT intern and stayed. Before security I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug. C|EH certified, with an MSc in Cybersecurity from NFSU.
 
 ### Things I've made
 
@@ -15,7 +15,7 @@ I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks
 
 ### What the work taught me
 
-- LLM judges grade code on how it looks. Our paper, accepted with Springer, found they pass 89.6–100% of C programs with real memory bugs.
+- LLM judges grade code on how it looks. Our paper, accepted with Springer and presented at iwAIIS 2026, found they pass 89.6–100% of C programs with real memory bugs.
 - Small models don't need a bigger context window as much as they need a plan.
 
 ### Find me
