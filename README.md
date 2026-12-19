@@ -2,7 +2,7 @@
 
 Application security engineer. I test web, network and Android targets, and build the agent tooling that runs and verifies those tests.
 
-Cybersecurity Analyst at Forenzy Networks · C|EH · MSc Cybersecurity, NFSU
+Cybersecurity Analyst at Forenzy Networks Pvt Ltd · C|EH (issued 12 Dec 2026) · MSc Cybersecurity, NFSU
 
 **Selected work**
 
