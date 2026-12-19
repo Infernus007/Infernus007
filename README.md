@@ -4,7 +4,7 @@
 
 I'm Jash. I find the holes in web apps and APIs, and then I build the tools that would have found them faster.
 
-Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production systems as a VAPT intern at Forenzy Networks. Before that I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug.
+I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks and Android apps and build agent harnesses that run those tests and back every finding with evidence. I joined as a VAPT intern and stayed. Before security I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug. MSc in Cybersecurity from NFSU.
 
 ### Things I've made
 
@@ -20,4 +20,4 @@ Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production 
 
 ### Find me
 
-[Portfolio](https://jashnaik-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jash-naik/) · Gujarat, India
+[Portfolio](https://jashnaik-portfolio.vercel.app) · [Resume](https://jashnaik-portfolio.vercel.app/resume/Jash-Naik-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jash-naik/) · Gujarat, India
