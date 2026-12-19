@@ -4,7 +4,7 @@
 
 I'm Jash. I find the holes in web apps and APIs, and then I build the tools that would have found them faster.
 
-I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks and Android apps and build agent harnesses that run those tests and back every finding with evidence. I joined as a VAPT intern and stayed. Before security I spent two years shipping product at Algobrain AI, which is why I test like someone who has written the bug. C|EH certified, with an MSc in Cybersecurity from NFSU.
+I'm a cybersecurity analyst at Forenzy Networks, where I test web apps, networks and Android apps and build agent harnesses that run those tests and back every finding with evidence. I joined as a VAPT intern and stayed. Before security I spent two years shipping web and mobile apps at AlgoBrain AI and for freelance clients, which is why I test like someone who has written the bug. C|EH certified, with an MSc in Cybersecurity from NFSU.
 
 ### Things I've made
 
