@@ -8,7 +8,7 @@ Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production 
 
 ### Things I've made
 
-- **[VILGAX](https://jashnaik.vercel.app/en/docs/security/projects/vilgax)**: an autonomous pentesting platform. One agent, a goal, and a rule that it can't call the job done until it shows what it hasn't covered.
+- **[VILGAX](https://jashnaik-portfolio.vercel.app/en/docs/security/projects/vilgax)**: an autonomous pentesting platform. One agent, a goal, and a rule that it can't call the job done until it shows what it hasn't covered.
 - **[Ṛju](https://github.com/Infernus007/rju)**: a harness that gets small, local models through multi-phase pentests. Up to 7× more findings on 44 OWASP targets, zero false positives.
 - **[MemAgent](https://github.com/Infernus007/MemAgent)**: the memory layer behind both: a 768-token memory that never grows, and shell state that survives between phases.
 - **[VESSA](https://github.com/Infernus007/Vessa)**: a WAF where regex rules and a DistilBERT classifier check each other's work.
@@ -20,4 +20,4 @@ Right now I'm finishing an MSc in Cybersecurity at NFSU and auditing production 
 
 ### Find me
 
-[Portfolio](https://jashnaik.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jash-naik/) · Gujarat, India
+[Portfolio](https://jashnaik-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jash-naik/) · Gujarat, India
